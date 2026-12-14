@@ -15,7 +15,9 @@
 ```text
 Old (this repo)     →  Wails + Go + React  (archived development)
 New                 →  Tauri 2 + React     (current product)
+Source (current)    →  fabwaseem/snipshot-v2
 Public binaries     →  fabwaseem/snipshot-releases
+Website             →  snipshot-alpha.vercel.app
 ```
 
 ## What's new in the upgrade
